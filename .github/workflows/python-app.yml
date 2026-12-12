@@ -16,6 +16,9 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./CodeGuardAI_Improved/CodeGuardAI
 
     steps:
     - uses: actions/checkout@v4
