@@ -17,7 +17,7 @@ Open the CodeGuard AI repository on GitHub and click **Fork** to create your own
 Replace `your-username` with your GitHub username.
 
 ```bash
-git clone https://github.com/your-username/CodeGuardAI.git
+git clone https://github.com/your-username/CodeGuard-AI.git
 cd CodeGuardAI
 ```
 
